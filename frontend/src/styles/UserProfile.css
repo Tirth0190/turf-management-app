@@ -1,0 +1,37 @@
+.profile-main {
+  max-width: 850px;
+  margin: 2rem auto;
+  display: flex;
+  gap: 2.5rem;
+}
+.profile-card {
+  flex-basis: 280px;
+  background: #eefbe6;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px #176b2b19;
+  padding: 2rem 1.2rem 1rem 1.2rem;
+  text-align: center;
+  min-width: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.profile-avatar {
+  background: #d6e6d4;
+  width: 68px; height: 68px; border-radius: 50%;
+  margin-bottom: 1.2rem;
+}
+.profile-edit {
+  margin-top: 1rem;
+}
+.profile-info { text-align: left; width: 100%; }
+.profile-history { flex: 1; background: #fff; border-radius: 14px; box-shadow: 0 8px 32px #00000013; padding: 1.5rem; }
+.profile-hist-summary { display: flex; gap: 2rem; margin-bottom: 1.2rem; }
+.profile-hist-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .98rem;
+}
+.profile-hist-table th, .profile-hist-table td { padding: .75rem .7rem; border-bottom: 1px solid #eee; }
+.status-completed { color: #176B2B; font-weight: 600; }
+.status-upcoming { color: #ff9900; font-weight: 600; }

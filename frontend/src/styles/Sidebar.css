@@ -1,0 +1,30 @@
+.sidebar {
+  background: #176B2B;
+  color: #fff;
+  padding: 2rem 1rem;
+  width: 200px;
+  min-height: 100vh;
+  position: fixed;
+  left: 0; top: 0;
+  font-size: 1.1rem;
+}
+.sidebar-logo {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 2.5rem;
+  letter-spacing: .5px;
+}
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+}
+.sidebar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.sidebar a:hover {
+  color: #ffe600;
+}

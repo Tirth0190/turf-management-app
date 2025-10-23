@@ -1,0 +1,21 @@
+.auth-card {
+  background: #f7f9ea;
+  box-shadow: 0 6px 30px #176b2b11;
+}
+
+.auth-card h2 {
+  color: #176B2B;
+}
+
+.form label { margin-bottom: 0.2rem; }
+.form input { margin-bottom: 1rem; }
+.terms-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.95rem;
+}
+.btn {
+  margin-top: 0.5rem;
+}

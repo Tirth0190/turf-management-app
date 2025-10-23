@@ -1,0 +1,37 @@
+.admin-dashboard-main.dark {
+  background: #252834;
+  color: #fff;
+  max-width: 910px;
+  margin: 2rem auto;
+  border-radius: 16px;
+  box-shadow: 0 6px 28px #0003;
+  padding: 2rem;
+}
+.admin-dashboard-header {
+  display: flex;
+  gap: 3rem;
+  margin-bottom: 2.2rem;
+}
+.admin-dashboard-header > div {
+  background: #232a3a;
+  color: #ffe600;
+  border-radius: 12px;
+  font-size: 1.18rem;
+  padding: 1.4rem 2rem;
+}
+.admin-dashboard-header .pending {
+  border: 2px solid #ffaf00;
+  color: #fff;
+}
+.recent-bookings h3 { margin-top: 2rem; }
+.recent-bookings table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.recent-bookings td, .recent-bookings th {
+  padding: .8rem;
+  border-bottom: 1px solid #333;
+}
+.recent-bookings td.green { color: #28d170; font-weight: bold;}
+.recent-bookings td.yellow { color: #ffe600; font-weight: bold;}
+.recent-bookings td.red { color: #ff5252; font-weight: bold;}
